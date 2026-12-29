@@ -13,6 +13,7 @@ function open(path: string, me: Me | null) {
     'fetch',
     vi.fn(async (url: string) => {
       if (url === '/api/auth/logout') return new Response(null, { status: 204 });
+      if (url !== '/api/auth/me') return Response.json([]);
       return me ? Response.json(me) : new Response(null, { status: 401 });
     }),
   );

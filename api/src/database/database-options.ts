@@ -1,5 +1,12 @@
 import type { DataSourceOptions } from 'typeorm';
+import { GymGrade } from '../gyms/gym-grade.entity';
+import { GymHours } from '../gyms/gym-hours.entity';
+import { GymPrice } from '../gyms/gym-price.entity';
+import { Gym } from '../gyms/gym.entity';
 import { User } from '../users/user.entity';
+import { Climb } from '../visits/climb.entity';
+import { Visit } from '../visits/visit.entity';
+import { CreateGymsAndVisits1798504900000 } from './migrations/1798504900000-create-gyms-and-visits';
 import { CreateUsers1798504200000 } from './migrations/1798504200000-create-users';
 
 function required(name: string): string {
@@ -27,9 +34,11 @@ export function databaseOptions(): DataSourceOptions {
     database: required('DB_NAME'),
     charset: 'utf8mb4',
     timezone: 'Z',
+    // 날짜만 있는 값은 글자 그대로 받아 서버 시간대 때문에 하루가 밀리지 않게 합니다.
+    dateStrings: ['DATE'],
     extra: connectionSecurity(process.env.DB_HOST),
-    entities: [User],
-    migrations: [CreateUsers1798504200000],
+    entities: [User, Gym, GymHours, GymPrice, GymGrade, Visit, Climb],
+    migrations: [CreateUsers1798504200000, CreateGymsAndVisits1798504900000],
     // 표는 마이그레이션으로만 바꿉니다. 켜면 기존 기록이 지워질 수 있습니다.
     synchronize: false,
     migrationsRun: false,

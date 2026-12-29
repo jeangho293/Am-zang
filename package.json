@@ -13,6 +13,7 @@
     "dev:web": "npm run dev -w web",
     "db:up": "docker compose up -d --wait",
     "db:migrate": "npm run migration:run -w api",
+    "db:seed": "npm run seed -w api",
     "build": "npm run build --workspaces",
     "typecheck": "npm run typecheck --workspaces",
     "test": "npm run test --workspaces",
