@@ -1,0 +1,20 @@
+# 로컬 개발과 테스트 전용 MySQL입니다. 예전 DB와 겹치지 않도록 3307 포트와 별도 볼륨을 씁니다.
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: climbing
+    ports:
+      - '127.0.0.1:3307:3306'
+    volumes:
+      - climbing-mysql:/var/lib/mysql
+    healthcheck:
+      # TCP로 확인해야 초기화 중인 임시 서버를 준비된 것으로 보지 않습니다.
+      test: ['CMD', 'mysqladmin', 'ping', '-h', '127.0.0.1', '-uroot', '-proot']
+      interval: 3s
+      timeout: 3s
+      retries: 40
+
+volumes:
+  climbing-mysql:
