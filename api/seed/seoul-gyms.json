@@ -1,0 +1,1094 @@
+[
+  {
+    "name": "더클라임 논현점",
+    "region": "서초구",
+    "address": "서울 서초구 강남대로 519 지하 1층",
+    "phone": null,
+    "mapUrl": "https://map.kakao.com/link/search/%EB%8D%94%ED%81%B4%EB%9D%BC%EC%9E%84%20%EB%85%BC%ED%98%84%EC%A0%90",
+    "websiteUrl": "https://www.instagram.com/theclimb_nonhyeon/",
+    "parkingType": "unknown",
+    "parkingMemo": null,
+    "closureNote": "주말 시간은 공휴일에도 적용",
+    "status": "open",
+    "verifiedOn": "2026-12-29",
+    "needsCheck": ["prices", "parking", "grades"],
+    "hours": [
+      {
+        "weekday": 1,
+        "closed": false,
+        "opensAt": "09:30",
+        "closesAt": "23:30"
+      },
+      {
+        "weekday": 2,
+        "closed": false,
+        "opensAt": "09:30",
+        "closesAt": "23:30"
+      },
+      {
+        "weekday": 3,
+        "closed": false,
+        "opensAt": "09:30",
+        "closesAt": "23:30"
+      },
+      {
+        "weekday": 4,
+        "closed": false,
+        "opensAt": "09:30",
+        "closesAt": "23:30"
+      },
+      {
+        "weekday": 5,
+        "closed": false,
+        "opensAt": "09:30",
+        "closesAt": "23:30"
+      },
+      {
+        "weekday": 6,
+        "closed": false,
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+      },
+      {
+        "weekday": 0,
+        "closed": false,
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+      }
+    ],
+    "prices": [],
+    "grades": [
+      {
+        "name": "흰색",
+        "color": "#FFFFFF",
+        "vMin": "VB",
+        "vMax": "VB"
+      },
+      {
+        "name": "노랑",
+        "color": "#FDD835",
+        "vMin": "V0-",
+        "vMax": "V0-"
+      },
+      {
+        "name": "주황",
+        "color": "#FB8C00",
+        "vMin": "V0",
+        "vMax": "V0"
+      },
+      {
+        "name": "초록",
+        "color": "#43A047",
+        "vMin": "V0+",
+        "vMax": "V0+"
+      },
+      {
+        "name": "파랑",
+        "color": "#1E88E5",
+        "vMin": "V1",
+        "vMax": "V2"
+      },
+      {
+        "name": "빨강",
+        "color": "#E53935",
+        "vMin": "V3",
+        "vMax": "V4"
+      },
+      {
+        "name": "핑크",
+        "color": "#EC407A",
+        "vMin": "V5",
+        "vMax": "V5"
+      },
+      {
+        "name": "보라",
+        "color": "#8E24AA",
+        "vMin": "V6",
+        "vMax": "V6"
+      },
+      {
+        "name": "회색",
+        "color": "#9E9E9E",
+        "vMin": "V7",
+        "vMax": "V7"
+      },
+      {
+        "name": "갈색",
+        "color": "#6D4C41",
+        "vMin": "V8",
+        "vMax": "V8"
+      },
+      {
+        "name": "검정",
+        "color": "#212121",
+        "vMin": "V9",
+        "vMax": "V10"
+      }
+    ],
+    "_sources": {
+      "hours": "https://www.instagram.com/theclimb_nonhyeon/",
+      "address": "https://lapinsworld.com/climbing/14/",
+      "prices": [
+        "https://lapinsworld.com/climbing/14/",
+        "https://cliffculture.com/climbing-gyms/south-korea/seoul/the-climb-nonhyeon/"
+      ],
+      "parking": "https://lapinsworld.com/climbing/14/",
+      "grades": "https://spiri7.com/gym/%EB%8D%94%ED%81%B4%EB%9D%BC%EC%9E%84%20%EB%85%BC%ED%98%84%EC%A0%90"
+    }
+  },
+  {
+    "name": "더클라임 연남점",
+    "region": "마포구",
+    "address": "서울 마포구 양화로 186",
+    "phone": null,
+    "mapUrl": "https://map.kakao.com/link/search/%EB%8D%94%ED%81%B4%EB%9D%BC%EC%9E%84%20%EC%97%B0%EB%82%A8%EC%A0%90",
+    "websiteUrl": "https://www.instagram.com/theclimb_yeonnam/",
+    "parkingType": "unknown",
+    "parkingMemo": null,
+    "closureNote": "주말 시간은 공휴일에도 적용",
+    "status": "open",
+    "verifiedOn": "2026-12-29",
+    "needsCheck": ["prices", "parking", "grades"],
+    "hours": [
+      {
+        "weekday": 1,
+        "closed": false,
+        "opensAt": "07:30",
+        "closesAt": "00:00"
+      },
+      {
+        "weekday": 2,
+        "closed": false,
+        "opensAt": "07:30",
+        "closesAt": "00:00"
+      },
+      {
+        "weekday": 3,
+        "closed": false,
+        "opensAt": "07:30",
+        "closesAt": "00:00"
+      },
+      {
+        "weekday": 4,
+        "closed": false,
+        "opensAt": "07:30",
+        "closesAt": "00:00"
+      },
+      {
+        "weekday": 5,
+        "closed": false,
+        "opensAt": "07:30",
+        "closesAt": "00:00"
+      },
+      {
+        "weekday": 6,
+        "closed": false,
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+      },
+      {
+        "weekday": 0,
+        "closed": false,
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+      }
+    ],
+    "prices": [],
+    "grades": [
+      {
+        "name": "흰색",
+        "color": "#FFFFFF",
+        "vMin": "VB",
+        "vMax": "VB"
+      },
+      {
+        "name": "노랑",
+        "color": "#FDD835",
+        "vMin": "V0-",
+        "vMax": "V0-"
+      },
+      {
+        "name": "주황",
+        "color": "#FB8C00",
+        "vMin": "V0",
+        "vMax": "V0"
+      },
+      {
+        "name": "초록",
+        "color": "#43A047",
+        "vMin": "V0+",
+        "vMax": "V0+"
+      },
+      {
+        "name": "파랑",
+        "color": "#1E88E5",
+        "vMin": "V1",
+        "vMax": "V2"
+      },
+      {
+        "name": "빨강",
+        "color": "#E53935",
+        "vMin": "V3",
+        "vMax": "V4"
+      },
+      {
+        "name": "핑크",
+        "color": "#EC407A",
+        "vMin": "V5",
+        "vMax": "V5"
+      },
+      {
+        "name": "보라",
+        "color": "#8E24AA",
+        "vMin": "V6",
+        "vMax": "V6"
+      },
+      {
+        "name": "회색",
+        "color": "#9E9E9E",
+        "vMin": "V7",
+        "vMax": "V7"
+      },
+      {
+        "name": "갈색",
+        "color": "#6D4C41",
+        "vMin": "V8",
+        "vMax": "V8"
+      },
+      {
+        "name": "검정",
+        "color": "#212121",
+        "vMin": "V9",
+        "vMax": "V10"
+      }
+    ],
+    "_sources": {
+      "hours": "https://www.instagram.com/theclimb_yeonnam/",
+      "address": "https://cliffculture.com/climbing-gyms/south-korea/seoul/the-climb-yeonnam/",
+      "prices": ["https://cliffculture.com/climbing-gyms/south-korea/seoul/the-climb-yeonnam/"],
+      "grades": "https://spiri7.com/gym/%EB%8D%94%ED%81%B4%EB%9D%BC%EC%9E%84%20%EC%97%B0%EB%82%A8%EC%A0%90"
+    }
+  },
+  {
+    "name": "더클라임 양재점",
+    "region": "강남구",
+    "address": "서울 강남구 남부순환로 2615 지하 1층",
+    "phone": "02-576-8821",
+    "mapUrl": "https://map.kakao.com/link/search/%EB%8D%94%ED%81%B4%EB%9D%BC%EC%9E%84%20%EC%96%91%EC%9E%AC%EC%A0%90",
+    "websiteUrl": "https://www.instagram.com/theclimb_yangjae/",
+    "parkingType": "unknown",
+    "parkingMemo": null,
+    "closureNote": "주말 시간은 공휴일에도 적용",
+    "status": "open",
+    "verifiedOn": "2026-12-29",
+    "needsCheck": ["prices", "parking", "grades"],
+    "hours": [
+      {
+        "weekday": 1,
+        "closed": false,
+        "opensAt": "08:30",
+        "closesAt": "00:00"
+      },
+      {
+        "weekday": 2,
+        "closed": false,
+        "opensAt": "08:30",
+        "closesAt": "00:00"
+      },
+      {
+        "weekday": 3,
+        "closed": false,
+        "opensAt": "08:30",
+        "closesAt": "00:00"
+      },
+      {
+        "weekday": 4,
+        "closed": false,
+        "opensAt": "08:30",
+        "closesAt": "00:00"
+      },
+      {
+        "weekday": 5,
+        "closed": false,
+        "opensAt": "08:30",
+        "closesAt": "00:00"
+      },
+      {
+        "weekday": 6,
+        "closed": false,
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+      },
+      {
+        "weekday": 0,
+        "closed": false,
+        "opensAt": "08:00",
+        "closesAt": "22:00"
+      }
+    ],
+    "prices": [],
+    "grades": [
+      {
+        "name": "흰색",
+        "color": "#FFFFFF",
+        "vMin": "VB",
+        "vMax": "VB"
+      },
+      {
+        "name": "노랑",
+        "color": "#FDD835",
+        "vMin": "V0-",
+        "vMax": "V0-"
+      },
+      {
+        "name": "주황",
+        "color": "#FB8C00",
+        "vMin": "V0",
+        "vMax": "V0"
+      },
+      {
+        "name": "초록",
+        "color": "#43A047",
+        "vMin": "V0+",
+        "vMax": "V0+"
+      },
+      {
+        "name": "파랑",
+        "color": "#1E88E5",
+        "vMin": "V1",
+        "vMax": "V2"
+      },
+      {
+        "name": "빨강",
+        "color": "#E53935",
+        "vMin": "V3",
+        "vMax": "V4"
+      },
+      {
+        "name": "핑크",
+        "color": "#EC407A",
+        "vMin": "V5",
+        "vMax": "V5"
+      },
+      {
+        "name": "보라",
+        "color": "#8E24AA",
+        "vMin": "V6",
+        "vMax": "V6"
+      },
+      {
+        "name": "회색",
+        "color": "#9E9E9E",
+        "vMin": "V7",
+        "vMax": "V7"
+      },
+      {
+        "name": "갈색",
+        "color": "#6D4C41",
+        "vMin": "V8",
+        "vMax": "V8"
+      },
+      {
+        "name": "검정",
+        "color": "#212121",
+        "vMin": "V9",
+        "vMax": "V10"
+      }
+    ],
+    "_sources": {
+      "hours": "https://www.instagram.com/theclimb_yangjae/",
+      "address": "https://www.ktourmap.com/spotDetails.jsp?contentId=2753381",
+      "prices": ["https://cliffculture.com/climbing-gyms/south-korea/seoul/the-climb-yangjae/"],
+      "parking": "https://www.ktourmap.com/spotDetails.jsp?contentId=2753381",
+      "grades": "https://spiri7.com/gym/%EB%8D%94%ED%81%B4%EB%9D%BC%EC%9E%84%20%EC%96%91%EC%9E%AC%EC%A0%90"
+    }
+  },
+  {
+    "name": "서울숲클라이밍 구로점",
+    "region": "구로구",
+    "address": "서울 구로구 디지털로 300 지하 1층",
+    "phone": null,
+    "mapUrl": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%EC%88%B2%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D%20%EA%B5%AC%EB%A1%9C%EC%A0%90",
+    "websiteUrl": "https://www.instagram.com/seoulforest_guro/",
+    "parkingType": "free",
+    "parkingMemo": "지밸리몰 주차장 지하 2~4층, 5시간 무료",
+    "closureNote": null,
+    "status": "open",
+    "verifiedOn": "2026-12-29",
+    "needsCheck": ["prices", "grades"],
+    "hours": [
+      {
+        "weekday": 1,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 2,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 3,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 4,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 5,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 6,
+        "closed": false,
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+      },
+      {
+        "weekday": 0,
+        "closed": false,
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+      }
+    ],
+    "prices": [],
+    "grades": [
+      {
+        "name": "빨강",
+        "color": "#E53935",
+        "vMin": "VB",
+        "vMax": "VB"
+      },
+      {
+        "name": "주황",
+        "color": "#FB8C00",
+        "vMin": "V0-",
+        "vMax": "V0-"
+      },
+      {
+        "name": "노랑",
+        "color": "#FDD835",
+        "vMin": "V0",
+        "vMax": "V0"
+      },
+      {
+        "name": "초록",
+        "color": "#43A047",
+        "vMin": "V0+",
+        "vMax": "V0+"
+      },
+      {
+        "name": "파랑",
+        "color": "#1E88E5",
+        "vMin": "V1",
+        "vMax": "V2"
+      },
+      {
+        "name": "남색",
+        "color": "#283593",
+        "vMin": "V3",
+        "vMax": "V3"
+      },
+      {
+        "name": "보라",
+        "color": "#8E24AA",
+        "vMin": "V4",
+        "vMax": "V5"
+      },
+      {
+        "name": "갈색",
+        "color": "#6D4C41",
+        "vMin": "V6",
+        "vMax": "V6"
+      },
+      {
+        "name": "검정",
+        "color": "#212121",
+        "vMin": "V7",
+        "vMax": "V7"
+      }
+    ],
+    "_sources": {
+      "hours": "https://www.instagram.com/seoulforest_guro/",
+      "address": "https://www.instagram.com/seoulforest_guro/",
+      "prices": ["https://lapinsworld.com/climbing/14/"],
+      "parking": "https://www.instagram.com/seoulforest_guro/",
+      "grades": "https://spiri7.com/gym/%EC%84%9C%EC%9A%B8%EC%88%B2%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D%20%EA%B5%AC%EB%A1%9C%EC%A0%90"
+    }
+  },
+  {
+    "name": "서울숲클라이밍 잠실점",
+    "region": "송파구",
+    "address": "서울 송파구 백제고분로7길 49 지하 1층",
+    "phone": null,
+    "mapUrl": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%EC%88%B2%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D%20%EC%9E%A0%EC%8B%A4%EC%A0%90",
+    "websiteUrl": "https://www.instagram.com/seoulforest_jamsil/",
+    "parkingType": "paid",
+    "parkingMemo": "최초 30분 무료, 이후 30분당 600원",
+    "closureNote": "주말 시간은 공휴일에도 적용",
+    "status": "open",
+    "verifiedOn": "2026-12-29",
+    "needsCheck": ["prices", "grades"],
+    "hours": [
+      {
+        "weekday": 1,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 2,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 3,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 4,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 5,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 6,
+        "closed": false,
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+      },
+      {
+        "weekday": 0,
+        "closed": false,
+        "opensAt": "09:00",
+        "closesAt": "21:00"
+      }
+    ],
+    "prices": [],
+    "grades": [
+      {
+        "name": "빨강",
+        "color": "#E53935",
+        "vMin": "VB",
+        "vMax": "VB"
+      },
+      {
+        "name": "주황",
+        "color": "#FB8C00",
+        "vMin": "V0-",
+        "vMax": "V0-"
+      },
+      {
+        "name": "노랑",
+        "color": "#FDD835",
+        "vMin": "V0",
+        "vMax": "V0"
+      },
+      {
+        "name": "초록",
+        "color": "#43A047",
+        "vMin": "V0+",
+        "vMax": "V0+"
+      },
+      {
+        "name": "파랑",
+        "color": "#1E88E5",
+        "vMin": "V1",
+        "vMax": "V2"
+      },
+      {
+        "name": "남색",
+        "color": "#283593",
+        "vMin": "V3",
+        "vMax": "V3"
+      },
+      {
+        "name": "보라",
+        "color": "#8E24AA",
+        "vMin": "V4",
+        "vMax": "V5"
+      },
+      {
+        "name": "갈색",
+        "color": "#6D4C41",
+        "vMin": "V6",
+        "vMax": "V6"
+      },
+      {
+        "name": "검정",
+        "color": "#212121",
+        "vMin": "V7",
+        "vMax": "V7"
+      }
+    ],
+    "_sources": {
+      "hours": "https://www.instagram.com/seoulforest_jamsil/",
+      "address": "https://www.instagram.com/seoulforest_jamsil/",
+      "parking": "https://www.instagram.com/seoulforest_jamsil/",
+      "grades": "https://spiri7.com/gym/%EC%84%9C%EC%9A%B8%EC%88%B2%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D%20%EC%9E%A0%EC%8B%A4%EC%A0%90"
+    }
+  },
+  {
+    "name": "클라이밍파크 강남점",
+    "region": "강남구",
+    "address": "서울 강남구 강남대로 364 지하 1층",
+    "phone": null,
+    "mapUrl": "https://map.kakao.com/link/search/%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D%ED%8C%8C%ED%81%AC%20%EA%B0%95%EB%82%A8%EC%A0%90",
+    "websiteUrl": "https://www.instagram.com/climbing_park_gangnam/",
+    "parkingType": "unknown",
+    "parkingMemo": null,
+    "closureNote": "주말 시간은 공휴일에도 적용",
+    "status": "open",
+    "verifiedOn": "2026-12-29",
+    "needsCheck": ["prices", "parking", "grades"],
+    "hours": [
+      {
+        "weekday": 1,
+        "closed": false,
+        "opensAt": "07:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 2,
+        "closed": false,
+        "opensAt": "07:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 3,
+        "closed": false,
+        "opensAt": "07:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 4,
+        "closed": false,
+        "opensAt": "07:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 5,
+        "closed": false,
+        "opensAt": "07:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 6,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+      },
+      {
+        "weekday": 0,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "21:00"
+      }
+    ],
+    "prices": [],
+    "grades": [
+      {
+        "name": "노랑",
+        "color": "#FDD835",
+        "vMin": "VB",
+        "vMax": "V0-"
+      },
+      {
+        "name": "핑크",
+        "color": "#EC407A",
+        "vMin": "V0",
+        "vMax": "V0"
+      },
+      {
+        "name": "파랑",
+        "color": "#1E88E5",
+        "vMin": "V0+",
+        "vMax": "V0+"
+      },
+      {
+        "name": "빨강",
+        "color": "#E53935",
+        "vMin": "V1",
+        "vMax": "V1"
+      },
+      {
+        "name": "보라",
+        "color": "#8E24AA",
+        "vMin": "V2",
+        "vMax": "V2"
+      },
+      {
+        "name": "갈색",
+        "color": "#6D4C41",
+        "vMin": "V3",
+        "vMax": "V4"
+      },
+      {
+        "name": "회색",
+        "color": "#9E9E9E",
+        "vMin": "V5",
+        "vMax": "V6"
+      },
+      {
+        "name": "검정",
+        "color": "#212121",
+        "vMin": "V7",
+        "vMax": "V7"
+      },
+      {
+        "name": "흰색",
+        "color": "#FFFFFF",
+        "vMin": "V8",
+        "vMax": "V8"
+      }
+    ],
+    "_sources": {
+      "hours": "https://www.instagram.com/climbing_park_gangnam/",
+      "address": "https://polle.com/place/5uToJM/",
+      "prices": ["https://polle.com/place/5uToJM/"],
+      "parking": "https://polle.com/place/5uToJM/",
+      "grades": "https://spiri7.com/gym/%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D%ED%8C%8C%ED%81%AC%20%EA%B0%95%EB%82%A8"
+    }
+  },
+  {
+    "name": "피커스 클라이밍 종로점",
+    "region": "종로구",
+    "address": "서울 종로구 돈화문로5가길 1 지하 4층",
+    "phone": null,
+    "mapUrl": "https://map.kakao.com/link/search/%ED%94%BC%EC%BB%A4%EC%8A%A4%20%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D%20%EC%A2%85%EB%A1%9C%EC%A0%90",
+    "websiteUrl": null,
+    "parkingType": "unknown",
+    "parkingMemo": null,
+    "closureNote": null,
+    "status": "open",
+    "verifiedOn": "2026-12-29",
+    "needsCheck": ["phone", "hours", "prices", "parking", "grades"],
+    "hours": [],
+    "prices": [],
+    "grades": [
+      {
+        "name": "빨강",
+        "color": "#E53935",
+        "vMin": "VB",
+        "vMax": "VB"
+      },
+      {
+        "name": "주황",
+        "color": "#FB8C00",
+        "vMin": "V0-",
+        "vMax": "V0-"
+      },
+      {
+        "name": "노랑",
+        "color": "#FDD835",
+        "vMin": "V0",
+        "vMax": "V0"
+      },
+      {
+        "name": "초록",
+        "color": "#43A047",
+        "vMin": "V0+",
+        "vMax": "V0+"
+      },
+      {
+        "name": "파랑",
+        "color": "#1E88E5",
+        "vMin": "V1",
+        "vMax": "V1"
+      },
+      {
+        "name": "남색",
+        "color": "#283593",
+        "vMin": "V2",
+        "vMax": "V2"
+      },
+      {
+        "name": "보라",
+        "color": "#8E24AA",
+        "vMin": "V3",
+        "vMax": "V4"
+      },
+      {
+        "name": "회색",
+        "color": "#9E9E9E",
+        "vMin": "V5",
+        "vMax": "V5"
+      },
+      {
+        "name": "검정",
+        "color": "#212121",
+        "vMin": "V6",
+        "vMax": "V6"
+      }
+    ],
+    "_sources": {
+      "hours": "https://playground.naragara.com/2068/",
+      "address": "https://lapinsworld.com/climbing/14/",
+      "phone": "https://joomaltory.com/place/2849db44-9dbc-4a95-9119-1f17f2b11c7f",
+      "prices": ["https://lapinsworld.com/climbing/14/"],
+      "parking": "https://lapinsworld.com/climbing/14/",
+      "grades": "https://spiri7.com/gym/%ED%94%BC%EC%BB%A4%EC%8A%A4%20%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D%20%EC%A2%85%EB%A1%9C"
+    }
+  },
+  {
+    "name": "서울볼더스 선유점",
+    "region": "영등포구",
+    "address": "서울 영등포구 양평로28마길 7 3층",
+    "phone": null,
+    "mapUrl": "https://map.kakao.com/link/search/%EC%84%9C%EC%9A%B8%EB%B3%BC%EB%8D%94%EC%8A%A4%20%EC%84%A0%EC%9C%A0%EC%A0%90",
+    "websiteUrl": "https://www.instagram.com/seoulboulders_seonyu/",
+    "parkingType": "unknown",
+    "parkingMemo": null,
+    "closureNote": "공휴일 10:00~20:00",
+    "status": "open",
+    "verifiedOn": "2026-12-29",
+    "needsCheck": ["phone", "prices", "parking", "grades"],
+    "hours": [
+      {
+        "weekday": 1,
+        "closed": false,
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 2,
+        "closed": false,
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 3,
+        "closed": false,
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 4,
+        "closed": false,
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 5,
+        "closed": false,
+        "opensAt": "12:00",
+        "closesAt": "23:00"
+      },
+      {
+        "weekday": 6,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+      },
+      {
+        "weekday": 0,
+        "closed": false,
+        "opensAt": "10:00",
+        "closesAt": "20:00"
+      }
+    ],
+    "prices": [],
+    "grades": [
+      {
+        "name": "빨강",
+        "color": "#E53935",
+        "vMin": "VB",
+        "vMax": "VB"
+      },
+      {
+        "name": "주황",
+        "color": "#FB8C00",
+        "vMin": "V0-",
+        "vMax": "V0-"
+      },
+      {
+        "name": "노랑",
+        "color": "#FDD835",
+        "vMin": "V0-",
+        "vMax": "V0+"
+      },
+      {
+        "name": "초록",
+        "color": "#43A047",
+        "vMin": "V1",
+        "vMax": "V1"
+      },
+      {
+        "name": "파랑",
+        "color": "#1E88E5",
+        "vMin": "V2",
+        "vMax": "V2"
+      },
+      {
+        "name": "남색",
+        "color": "#283593",
+        "vMin": "V3",
+        "vMax": "V4"
+      },
+      {
+        "name": "보라",
+        "color": "#8E24AA",
+        "vMin": "V5",
+        "vMax": "V6"
+      },
+      {
+        "name": "흰색",
+        "color": "#FFFFFF",
+        "vMin": "V7",
+        "vMax": "V8"
+      },
+      {
+        "name": "검정",
+        "color": "#212121",
+        "vMin": "V9",
+        "vMax": "V9"
+      }
+    ],
+    "_sources": {
+      "hours": "https://www.instagram.com/seoulboulders_seonyu/",
+      "address": "https://spiri7.com/gym/%EC%84%9C%EC%9A%B8%EB%B3%BC%EB%8D%94%EC%8A%A4_%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D_%EC%BB%B4%ED%8D%BC%EB%8B%88",
+      "phone": "https://discoverseoul.online/sports-and-fitness/rock-climbing-gyms/",
+      "grades": "https://spiri7.com/gym/%EC%84%9C%EC%9A%B8%EB%B3%BC%EB%8D%94%EC%8A%A4_%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D_%EC%BB%B4%ED%8D%BC%EB%8B%88"
+    }
+  },
+  {
+    "name": "그루트클라이밍",
+    "region": "성동구",
+    "address": "서울 성동구 성수일로 19 지하 2층",
+    "phone": "010-2850-3421",
+    "mapUrl": "https://map.kakao.com/link/search/%EA%B7%B8%EB%A3%A8%ED%8A%B8%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D",
+    "websiteUrl": null,
+    "parkingType": "unknown",
+    "parkingMemo": null,
+    "closureNote": null,
+    "status": "open",
+    "verifiedOn": "2026-12-29",
+    "needsCheck": ["hours", "parking", "grades"],
+    "hours": [],
+    "prices": [
+      {
+        "kind": "day",
+        "name": "일일 이용권",
+        "amount": 20000,
+        "memo": null
+      },
+      {
+        "kind": "other",
+        "name": "일일 체험",
+        "amount": 30000,
+        "memo": "이용권, 암벽화, 강습 포함"
+      },
+      {
+        "kind": "count",
+        "name": "5회 이용권",
+        "amount": 90000,
+        "memo": null
+      },
+      {
+        "kind": "count",
+        "name": "10회 이용권",
+        "amount": 170000,
+        "memo": null
+      },
+      {
+        "kind": "period",
+        "name": "1개월 이용권",
+        "amount": 130000,
+        "memo": null
+      },
+      {
+        "kind": "period",
+        "name": "3개월 이용권",
+        "amount": 330000,
+        "memo": null
+      }
+    ],
+    "grades": [
+      {
+        "name": "빨강",
+        "color": "#E53935",
+        "vMin": "V0-",
+        "vMax": "V0-"
+      },
+      {
+        "name": "주황",
+        "color": "#FB8C00",
+        "vMin": "V0",
+        "vMax": "V0"
+      },
+      {
+        "name": "노랑",
+        "color": "#FDD835",
+        "vMin": "V0+",
+        "vMax": "V0+"
+      },
+      {
+        "name": "초록",
+        "color": "#43A047",
+        "vMin": "V1",
+        "vMax": "V1"
+      },
+      {
+        "name": "파랑",
+        "color": "#1E88E5",
+        "vMin": "V2",
+        "vMax": "V2"
+      },
+      {
+        "name": "남색",
+        "color": "#283593",
+        "vMin": "V3",
+        "vMax": "V3"
+      },
+      {
+        "name": "보라",
+        "color": "#8E24AA",
+        "vMin": "V4",
+        "vMax": "V4"
+      },
+      {
+        "name": "갈색",
+        "color": "#6D4C41",
+        "vMin": "V5",
+        "vMax": "V6"
+      },
+      {
+        "name": "핑크",
+        "color": "#EC407A",
+        "vMin": "V7",
+        "vMax": "V7"
+      },
+      {
+        "name": "검정",
+        "color": "#212121",
+        "vMin": "V8",
+        "vMax": "V9"
+      }
+    ],
+    "_sources": {
+      "address": "https://www.daangn.com/kr/local-profile/%EA%B7%B8%EB%A3%A8%ED%8A%B8%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D-zm516gcpjurv/",
+      "prices": [
+        "https://www.daangn.com/kr/local-profile/%EA%B7%B8%EB%A3%A8%ED%8A%B8%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D-zm516gcpjurv/"
+      ],
+      "grades": "https://spiri7.com/gym/%EA%B7%B8%EB%A3%A8%ED%8A%B8%ED%81%B4%EB%9D%BC%EC%9D%B4%EB%B0%8D"
+    }
+  }
+]

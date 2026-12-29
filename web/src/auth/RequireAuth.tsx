@@ -21,7 +21,10 @@ export function RequireAuth({ admin = false }: { admin?: boolean }) {
       </Alert>
     );
   }
-  if (!me.data) return <Navigate to="/login" replace state={{ from: location.pathname }} />;
+  if (!me.data) {
+    const from = location.pathname + location.search;
+    return <Navigate to="/login" replace state={{ from }} />;
+  }
   if (admin && me.data.role !== 'admin') {
     return <Alert severity="warning">관리자만 볼 수 있는 화면입니다.</Alert>;
   }

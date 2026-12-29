@@ -28,9 +28,12 @@ npm run db:up
 
 ```sh
 npm run db:migrate
+npm run db:seed
 npm run dev:api
 npm run dev:web
 ```
+
+`db:seed`는 `api/seed/seoul-gyms.json`의 서울 암장 9곳을 넣습니다. 이름이 같은 암장이 이미 있으면 건너뜁니다. 공식 자료로 확인하지 못한 항목은 `needsCheck`에 적혀 있고 화면에 "확인 필요"로 나옵니다. 난이도 색상표는 모두 임시입니다. 관리자로 로그인해 암장 관리에서 값을 넣고 "확인 필요"를 끄세요.
 
 ## 데이터베이스
 

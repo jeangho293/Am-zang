@@ -37,7 +37,7 @@ describe('로그인과 권한', () => {
     dataSource = app.get(DataSource);
   });
   afterAll(() => app?.close());
-  beforeEach(() => dataSource.getRepository(User).clear());
+  beforeEach(() => dataSource.getRepository(User).deleteAll());
 
   async function signIn(credential: keyof typeof profiles) {
     const agent = request.agent(app.getHttpServer());
